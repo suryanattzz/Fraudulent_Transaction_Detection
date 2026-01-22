@@ -45,3 +45,13 @@ jupyter notebook Fraud_Detection.ipynb
 - Identify key fraud drivers and assess whether they make sense.
 - Recommend prevention actions and how to monitor their impact post-deployment.
 
+## Results & Visualizations
+
+### Model Performance
+![Performance Dashboard](Results/performance_dashboard.png)
+*Comprehensive model evaluation showing ROC curve, precision-recall curve, confusion matrix, and key metrics*
+
+### Key Fraud Indicators
+![Key Factors Analysis](Results/key_factors_analysis.png)
+*Feature importance analysis highlighting the primary predictors of fraudulent transactions*
+
